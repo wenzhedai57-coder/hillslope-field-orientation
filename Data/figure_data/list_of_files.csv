@@ -17,7 +17,7 @@ Fig6b.csv,The same by slope,13
 Fig6c.csv,Fields on the contour by angle between road and contour or fall line,12
 Fig6d.csv,Photographed fields adjacent to a road with rows on the contour,20
 Fig7a_FigS8a.csv,"Support-practice factor by slope, weighted by potential soil loss (equal to soil loss relative to rows along the fall line)",56
-Fig7b.csv,Share of the contour protection realized,4
+Fig7b.csv,Share of contour protection realized in the full sample including the exact-contour reference,4
 Fig8abc.csv,"Example field: boundary, contour lines, every second pass of 9 m width and grass strips (WKT, meters from the center of the field)",161
 Fig8d.csv,Modeled soil loss by slope for the sample in which passes were laid out,30
 Fig8e.csv,Additional field time and reduction of soil loss,2400
@@ -37,3 +37,5 @@ FigS8b.csv,Reduction of soil loss for different assumptions,6
 FigS8c.csv,Concentration of the reduction,10
 FigS8d.csv,Soil loss by continent relative to rows along the fall line,6
 Table3_fields.csv,Results for the 3465 fields in which passes were laid out,3465
+Table3_linkage.csv,Machine-pass field ID and uniquely matched erosion block where available,3465
+Table3_sensitivity.csv,Full machine-pass sample and linked subset sensitivity estimates in percent with interval bounds for the linked subset,14

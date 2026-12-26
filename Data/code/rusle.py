@@ -37,11 +37,14 @@ with rasterio.open(CACHE / 'soil/clay.tif') as _d: CRS = _d.crs
 CV = dict(wheat=.20, barley=.21, rye=.20, oats=.20, buckwheat=.20, cerealnes=.20, maize=.38, sorghum=.38, millet=.38, fonio=.38, rice=.15, soybean=.28); COTH = .32     # Panagos et al. 2015, Table 1; other crops: value for pulses
 _C = {}
 def cfac(lon, lat):
-    """cover-management factor: mean of crop values weighted by harvested area of 12 crops (CROPGRIDS) and by the rest of the cropland"""
+    """Cover-management factor weighted by CROPGRIDS croparea for 12 crops. Use COTH only if the sum of their positive areas is zero."""
     if not _C:
         num = 0; den = 0
+        # AUX is a reserved device name on Windows. Accept legacy layouts on POSIX.
+        folder = CACHE / 'cropgrids'
+        if not folder.is_dir() and os.name != 'nt': folder = CACHE / 'aux' / 'cg'
         for c, v in CV.items():
-            with netCDF4.Dataset(CACHE / f'aux/cg/CROPGRIDSv1.08_{c}.nc') as d: a = np.ma.filled(d['croparea'][:], np.nan).astype('f4'); la = d['lat'][:].data
+            with netCDF4.Dataset(folder / f'CROPGRIDSv1.08_{c}.nc') as d: a = np.ma.filled(d['croparea'][:], np.nan).astype('f4'); la = d['lat'][:].data
             a = np.where(a > 0, a, 0); a = a if la[0] > la[-1] else a[::-1]; num = num + a * v; den = den + a
         _C['c'] = np.where(den > 0, num / np.maximum(den, 1e-9), np.nan)
     a = _C['c']; n, m = a.shape; r = np.clip(((90 - np.asarray(lat)) / 180 * n).astype(int), 0, n - 1); c = np.clip(((np.asarray(lon) + 180) / 360 * m).astype(int), 0, m - 1); v = a[r, c]; return np.where(np.isfinite(v), v, COTH)

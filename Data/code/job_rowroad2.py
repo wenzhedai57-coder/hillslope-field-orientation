@@ -22,7 +22,7 @@ def go(p):
     if os.path.exists(q): return
     t = time.time()
     try: d = pd.read_pickle(p); r = around(d.lon.values, d.lat.values, np.array(list(d.ll), dtype=object)); pd.DataFrame(r, columns=COL, index=d.index).to_pickle(q); print(os.path.basename(p), len(d), round(float(np.isfinite(r[:, 0]).mean()), 2), round(time.time() - t), flush=True)
-    except Exception: print(p, 'ERR', traceback.format_exc()[-400:], flush=True)
+    except Exception: print(p, 'ERR', traceback.format_exc()[-400:], flush=True); raise
 if __name__ == '__main__':
     F = [str(CACHE / f'{a}/{b}.pkl') for a, b in [('rowdir', c) for c in 'us_rows cz at hr de_th de_by de_he de_bw de_sax it_1 pt es be_wal si fr jp'.split()] + [('rowmax', c) for c in ('Brazil-Flooding-May24', 'Kahramanmaras-turkey-earthquake-23', 'Morocco-Earthquake-Sept-2023', 'southafrica-flooding22')]]
     with mp.get_context('spawn').Pool(int(sys.argv[1])) as pool: [None for _ in pool.imap_unordered(go, F)]

@@ -1,0 +1,23 @@
+{
+  "year": 2025,
+  "zone": 33,
+  "row_group": 432,
+  "source_parcels": 8192,
+  "area_screened_geometry": 5535,
+  "hillslope_fields": 2772,
+  "admin0_codes": [
+    "AUT"
+  ],
+  "study_cropland": 2119,
+  "native_cropland": 2135,
+  "only_study": 55,
+  "only_native": 71,
+  "study_axis_count": 1918,
+  "study_axis_area_ha": 3238.9714279907225,
+  "study_A": -0.23405769204081275,
+  "study_within30_fraction": 0.20535665651295434,
+  "native_axis_count": 1934,
+  "native_axis_area_ha": 3247.790776843262,
+  "native_A": -0.23530972495218141,
+  "native_within30_fraction": 0.20550599233877834
+}

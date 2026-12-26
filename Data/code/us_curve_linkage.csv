@@ -1,0 +1,161 @@
+number,first_sorting,second_sorting,chip_index_zero_based,us_table_row_one_based,state,block,automatic_curved_positive
+1,curved along the contour,curved along the contour,6,3979,GA,104,0
+2,not,not,12,3761,GA,52,0
+3,not,unclear,19,3177,SC,111,0
+4,not,not,25,1969,AL,12,0
+5,curved along the contour,curved along the contour,35,1511,OK,151,1
+6,not,not,44,1053,TN,62,0
+7,not,not,46,2754,TN,62,0
+8,not,not,74,236,TN,77,0
+9,not,not,75,1234,TN,77,0
+10,not,not,103,651,TN,26,0
+11,curved along the contour,curved along the contour,107,2860,KY,46,0
+12,unclear,unclear,115,4204,TN,2,0
+13,curved along the contour,unclear,124,2429,NC,23,0
+14,not,unclear,128,2904,NC,23,0
+15,not,not,140,4004,KS,163,0
+16,not,not,157,1972,MO,113,0
+17,not,not,168,4115,MO,113,0
+18,not,not,173,152,KY,53,0
+19,unclear,unclear,185,1512,KY,53,1
+20,not,not,193,4230,KY,72,0
+21,not,not,204,1069,KY,100,0
+22,curved along the contour,curved along the contour,219,3868,KY,72,1
+23,unclear,unclear,227,1325,KY,90,0
+24,not,not,295,1406,KY,13,0
+25,not,not,303,1851,KY,13,0
+26,not,not,314,3041,KY,22,0
+27,not,not,320,3598,KY,13,0
+28,not,not,345,649,MD,35,0
+29,unclear,unclear,354,3194,MD,35,0
+30,unclear,unclear,356,3531,MD,35,0
+31,curved along the contour,curved along the contour,365,359,KS,94,1
+32,not,not,368,631,KS,80,0
+33,not,not,370,1440,KS,69,0
+34,not,not,375,3438,KS,69,0
+35,not,not,378,3948,KS,80,0
+36,not,curved along the contour,390,3569,KS,91,0
+37,curved along the contour,unclear,393,3953,KS,91,1
+38,curved along the contour,curved along the contour,406,3022,KS,29,1
+39,not,not,409,3736,KS,29,0
+40,unclear,unclear,422,1086,IL,4,0
+41,not,not,438,1322,IN,96,0
+42,not,not,441,3090,IL,96,0
+43,not,not,455,652,PA,15,0
+44,not,not,465,3812,WV,64,0
+45,curved along the contour,curved along the contour,474,1653,MD,49,1
+46,not,not,484,3674,PA,49,0
+47,unclear,unclear,499,2991,PA,25,1
+48,curved along the contour,curved along the contour,500,3712,PA,25,1
+49,curved along the contour,curved along the contour,516,4084,NE,124,1
+50,not,not,527,628,IA,37,0
+51,curved along the contour,curved along the contour,546,2097,IA,37,1
+52,curved along the contour,curved along the contour,554,2468,NE,29,0
+53,not,unclear,556,2692,MO,37,0
+54,curved along the contour,curved along the contour,558,3004,IA,37,1
+55,curved along the contour,curved along the contour,569,3518,IA,37,1
+56,not,unclear,580,4240,IA,37,0
+57,curved along the contour,curved along the contour,592,1096,MO,73,1
+58,curved along the contour,curved along the contour,594,1105,MO,73,0
+59,unclear,curved along the contour,597,1421,MO,73,0
+60,unclear,unclear,599,1529,MO,95,0
+61,not,not,601,1659,MO,95,0
+62,not,not,603,1834,IA,73,0
+63,curved along the contour,curved along the contour,624,4446,IA,73,0
+64,unclear,unclear,626,1907,MO,95,0
+65,curved along the contour,curved along the contour,634,1110,IA,44,0
+66,not,not,641,4153,IA,44,0
+67,curved along the contour,curved along the contour,657,822,IL,60,1
+68,not,not,658,2610,IL,60,0
+69,not,not,663,1429,IN,19,0
+70,not,not,710,4412,PA,15,0
+71,curved along the contour,curved along the contour,717,1362,PA,17,1
+72,not,unclear,729,3680,PA,7,0
+73,not,unclear,764,1047,PA,25,0
+74,curved along the contour,not,766,1136,PA,36,0
+75,not,not,784,1926,PA,7,0
+76,curved along the contour,curved along the contour,802,2856,PA,36,1
+77,not,not,804,2989,PA,36,0
+78,unclear,unclear,821,3568,PA,7,0
+79,curved along the contour,curved along the contour,842,374,PA,5,1
+80,not,curved along the contour,853,34,IA,28,0
+81,not,unclear,854,96,IA,28,0
+82,not,not,862,224,IA,0,0
+83,curved along the contour,unclear,867,476,IA,59,0
+84,not,unclear,875,1009,IA,0,0
+85,curved along the contour,unclear,892,1548,IA,0,1
+86,unclear,not,896,1711,IA,28,1
+87,curved along the contour,not,915,2756,IA,28,0
+88,not,not,920,3125,IA,28,0
+89,curved along the contour,curved along the contour,923,3162,IA,0,1
+90,curved along the contour,curved along the contour,924,3272,IA,0,1
+91,curved along the contour,curved along the contour,925,3286,IA,59,1
+92,unclear,curved along the contour,930,3403,IA,0,0
+93,unclear,curved along the contour,932,3525,IA,59,1
+94,curved along the contour,curved along the contour,941,3793,IA,28,0
+95,curved along the contour,curved along the contour,948,4116,IA,0,1
+96,curved along the contour,curved along the contour,954,4378,IA,0,1
+97,not,not,955,4414,IA,28,0
+98,not,not,979,1193,IA,3,0
+99,curved along the contour,curved along the contour,980,1324,IA,3,0
+100,not,unclear,982,1493,IA,65,0
+101,not,not,995,1839,IA,65,0
+102,not,not,998,2013,IA,3,0
+103,not,not,1011,2339,IA,89,0
+104,not,not,1041,3813,IA,3,0
+105,unclear,not,1050,4211,IA,65,0
+106,not,not,1055,9,IA,8,0
+107,not,not,1058,655,IA,8,0
+108,not,not,1059,820,IA,8,0
+109,not,not,1065,4419,IA,20,0
+110,not,not,1083,1592,IL,32,0
+111,not,unclear,1109,4427,CT,18,0
+112,curved along the contour,curved along the contour,1115,343,IA,14,0
+113,curved along the contour,curved along the contour,1124,898,IA,30,1
+114,curved along the contour,curved along the contour,1131,1264,IA,14,0
+115,unclear,curved along the contour,1134,1522,IA,30,0
+116,curved along the contour,unclear,1139,1865,IA,30,0
+117,not,curved along the contour,1142,2127,SD,30,0
+118,curved along the contour,curved along the contour,1145,2295,IA,14,1
+119,not,not,1155,2995,SD,30,0
+120,not,not,1160,3267,IA,14,0
+121,not,not,1179,1859,IA,14,0
+122,curved along the contour,unclear,1188,2543,IA,14,1
+123,not,not,1192,2732,IA,28,0
+124,curved along the contour,curved along the contour,1194,3033,IA,28,1
+125,curved along the contour,curved along the contour,1203,4097,IA,28,1
+126,not,unclear,1205,4213,IA,28,0
+127,not,not,1221,918,IA,20,0
+128,not,not,1232,419,IL,34,0
+129,not,not,1240,1789,WI,66,0
+130,not,not,1249,2925,WI,66,0
+131,curved along the contour,curved along the contour,1253,3653,IL,66,1
+132,not,unclear,1299,2573,WI,56,0
+133,not,not,1323,550,IL,102,0
+134,unclear,unclear,1369,229,SD,84,0
+135,unclear,not,1379,4006,MN,86,0
+136,not,not,1397,342,OR,31,0
+137,not,not,1401,2863,ID,92,0
+138,not,not,1404,1988,WY,98,0
+139,not,not,1405,2829,WY,98,0
+140,not,not,1406,4391,WY,98,0
+141,not,not,1409,227,MN,88,0
+142,not,not,1412,695,SD,88,0
+143,not,not,1414,2183,SD,45,0
+144,not,not,1436,132,WI,68,0
+145,unclear,curved along the contour,1438,276,WI,68,0
+146,not,unclear,1451,2020,WI,68,0
+147,curved along the contour,curved along the contour,1455,2395,WI,68,1
+148,not,not,1460,3182,WI,68,0
+149,not,not,1482,1385,NY,63,0
+150,not,not,1500,1029,OR,133,0
+151,not,not,1531,1721,WI,38,0
+152,curved along the contour,curved along the contour,1542,474,WA,48,1
+153,unclear,not,1544,1674,WA,48,0
+154,not,not,1547,2324,WA,48,0
+155,curved along the contour,curved along the contour,1548,2342,WA,48,0
+156,not,not,1551,1238,ID,48,0
+157,not,not,1559,1329,WA,133,0
+158,not,not,1562,2416,WA,76,0
+159,unclear,unclear,1570,137,WA,1,0
+160,unclear,not,1584,4346,WA,1,0

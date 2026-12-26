@@ -1,5 +1,5 @@
 rows,realized_contour_protection,lower,upper
 random orientation,0.23724,0.23724,0.23724
 present rows,0.28333,0.27528,0.29
-along the better side,0.37938,0.37342,0.38798
 best straight direction,0.50567,0.49353,0.51993
+exactly on the contour,1.0,1.0,1.0

@@ -28,7 +28,7 @@ def block(b):
                 else: out[m_[a], 3], out[m_[a], 4] = a_[b2], D
                 a, b2 = tr.query(pol, predicate='dwithin', distance=NEAR); r = np.radians(a_[b2]); V = [np.bincount(a, l_[b2] * v, minlength=len(m_)) for v in (np.ones(len(a)), np.cos(2 * r), np.sin(2 * r), np.cos(4 * r), np.sin(4 * r))]; out[m_, 5 + 5 * col:10 + 5 * col] = np.column_stack(V)
         np.save(q, out); open(CACHE / 'road2b.log', 'a').write(f"{b} {N} {hit.mean():.3f} {np.isfinite(out[:, 0]).mean():.2f} {time.time() - t:.0f}\n")
-    except Exception: open(CACHE / 'road2b.log', 'a').write(f"{b} ERR {traceback.format_exc()[-400:]!r}\n")
+    except Exception: open(CACHE / 'road2b.log', 'a').write(f"{b} ERR {traceback.format_exc()[-400:]!r}\n"); raise
 if __name__ == '__main__':
     B = [os.path.basename(p)[:-4] for p in sorted(glob.glob(str(IN / '*.npz')))]; np.random.default_rng(5).shuffle(B); B = [b for b in B if not (OUT / (b + '.npy')).exists()]; print(len(B), 'blocks left', flush=True)
     with mp.get_context('spawn').Pool(int(sys.argv[1]), maxtasksperchild=60) as p: [None for _ in p.imap_unordered(block, B)]

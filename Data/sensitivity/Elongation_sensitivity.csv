@@ -1,0 +1,5 @@
+sample,factor,fields,blocks,potential_loss_share_pct,mean_P,overestimation_pct,lower_pct_block_only,upper_pct_block_only
+all fields,P_present,1126739,1120,100,0.884282371,13.0860495,12.4721054,13.7313085
+all fields,P_present_long_slopes,1126739,1120,100,0.951971299,5.04518372,4.46844561,5.79834078
+rounded elongation > 1.50,P_present,837002,1114,72.3868938,0.88243466,13.322838,12.6551878,14.0836415
+rounded elongation > 1.50,P_present_long_slopes,837002,1114,72.3868938,0.951499826,5.09723413,4.48522509,5.88383132

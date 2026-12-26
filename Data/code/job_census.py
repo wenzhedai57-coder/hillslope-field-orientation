@@ -12,7 +12,7 @@ def safe(z,g):
     for a in range(3):
         try: return rowgroup(z,g,year)
         except Exception as e: err=traceback.format_exc()[-300:]; time.sleep(2)
-    open(CACHE/f'census{year}.log','a').write(f'ERR {z} {g} {err}\n'); return np.zeros(0,DT)
+    open(CACHE/f'census{year}.log','a').write(f'ERR {z} {g} {err}\n'); raise RuntimeError(f'FTW census failed for zone {z} group {g}: {err}')
 if __name__=='__main__':
     W=[]
     for z in sorted(IV[IV.year==year].zone.unique()):

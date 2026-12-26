@@ -1,8 +1,10 @@
 Data of "Global orientation of hillslope fields relative to the contour: influence of land surveys and roads and effects on soil erosion"
 Author: Wenzhe Dai, Universiti Teknologi Malaysia
+Version 1.1.0. Use the full GitHub release to reproduce field-level estimates.
+Run python reproduce_release.py from Data/code for offline checks.
 
 orientation_and_P_factor_0p25deg.csv
-  One row for each cell of 0.25 degrees with fields on slopes of 3-40% (cropland class of ESA WorldCover 2021).
+  One row for each cell of 0.25 degrees with fields on slopes of 3-40% (ESA WorldCover 2021 v200, second overview, with code 0 retained where unresolved).
   lat, lon                    center of the cell (WGS 84)
   hillslope_fields            number of all hillslope cropland fields of the global field map
   hillslope_cropland_ha       their area
@@ -66,7 +68,7 @@ field_data
   Sources and licenses of the field map, parcel maps, photographs, elevation models and roads are listed in Table S1 (Supplementary_Tables.xlsx).
 
 figure_data
-  Data behind the figures, one file for each panel; list_of_files.csv describes the files.
+  Data behind the figures, including the data for multiple panels where indicated; list_of_files.csv describes the files.
   Shares are given as fractions unless the column name says otherwise; lower and upper are the limits of 95% confidence intervals.
   Figs. S2a and S2e are based on Table S4, Fig. S5 on Table S6 and Fig. S7 on orientation_and_P_factor_0p25deg.csv.
   Fig. 1a is a drawing. The photographs in Figs. 1b, 4a and S4e come from the services named in the captions and in Table S1;
@@ -76,4 +78,19 @@ code
   Python code of the analysis and the figures; see README.md in the folder.
   us_curve_sortings.csv contains the visual sortings of photographs described in Text S2.
 
-Values by country and by Reference Soil Group are given in Tables S2 and S3 (Supplementary_Tables.xlsx).
+sensitivity
+  paired_cells.csv contains the two-way comparison of 12 selected cells for Table S7.
+  Figure7_check.csv and Elongation_sensitivity.csv compare the plotted results with the released erosion records.
+  See sensitivity/README.md for filters, exact units and examples.
+
+worldcover
+  Pixel lookups, counts, conditional estimates and block reconstruction for Table S8.
+  See worldcover/README.md. Original land-cover flags were not archived.
+
+Values by country and Reference Soil Group appear in Tables S2 and S3 (Supplementary_Tables.xlsx).
+Table S2 has 6,755 fewer fields than the grid (4,769 fewer with clear axes). The country
+pipeline excludes unassigned country codes. These differences are not additional field rows.
+The two US photographic comparisons use different denominators. Fig. 5a uses 3,593
+single-direction fields. Fig. 5b includes 179 more fields with curved contour rows.
+US soil-loss calibration also used 230 compact USDA fields (Table S1) for which the
+original individual photographic records are not part of the archive.

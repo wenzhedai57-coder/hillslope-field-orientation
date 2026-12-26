@@ -8,7 +8,9 @@ def run(a):
     for a_ in range(3):
         try: r = turn_group(z, g, year); break
         except Exception: err = traceback.format_exc()[-300:]; time.sleep(2); r = 'ERR'
-    if isinstance(r, str): open(CACHE / 'turn2025.log', 'a').write(f'ERR {z} {k} {g} {err}\n'); return 0
+    if isinstance(r, str):
+        open(CACHE / 'turn2025.log', 'a').write(f'ERR {z} {k} {g} {err}\n')
+        raise RuntimeError(f'FTW direction job failed for zone {z} group {g}: {err}')
     n = 0 if r is None else len(r['lon'])
     if n: np.savez(p, **r)
     open(CACHE / 'turn2025.log', 'a').write(f'{z} {k} {g} {n} {time.time() - t:.0f}\n'); return n

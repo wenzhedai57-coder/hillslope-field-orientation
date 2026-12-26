@@ -1,0 +1,15 @@
+sample,fields,blocks,metric,estimate_pct,lower_pct,upper_pct
+all machine-pass fields,3465,,reduction_one_contour,5.538216,,
+all machine-pass fields,3465,,reduction_each_strip,24.28396,,
+all machine-pass fields,3465,,reduction_exact_contour,11.323571,,
+all machine-pass fields,3465,,reduction_exact_contour_with_strips,35.620038,,
+all machine-pass fields,3465,,extra_time_one_contour,2.869676,,
+all machine-pass fields,3465,,extra_time_each_strip,2.646245,,
+all machine-pass fields,3465,,area_in_strips,6.434885,,
+linked subset,3402,240,reduction_one_contour,5.522743,4.102671,7.585375
+linked subset,3402,240,reduction_each_strip,24.28895,22.677257,25.93224
+linked subset,3402,240,reduction_exact_contour,11.25114,8.697076,15.091515
+linked subset,3402,240,reduction_exact_contour_with_strips,35.582951,33.31247,38.540588
+linked subset,3402,240,extra_time_one_contour,2.867101,2.432629,3.461131
+linked subset,3402,240,extra_time_each_strip,2.617904,1.91956,3.232382
+linked subset,3402,240,area_in_strips,6.490768,5.784213,7.31644
