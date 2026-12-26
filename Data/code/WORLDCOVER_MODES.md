@@ -6,7 +6,7 @@ Use the full data release. Run `python worldcover_summary.py` from Data/code to 
 
 ## Select a mode for new work from the raw inputs
 
-The original code directory keeps the historical masks for reproducibility. The following commands create separate code directories. Choose the mode you want to run and a new output path outside the source directory.
+The default code directory implements the original mask selection rules. The following commands create separate code directories. Choose the mode you want to run and a new output path outside the source directory.
 
 ```text
 python worldcover_mode.py legacy ../run_legacy

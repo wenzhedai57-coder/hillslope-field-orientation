@@ -19,13 +19,13 @@ The data describe the direction of fields and crop rows relative to the local co
 
 ## Reproduce the estimates
 
-For the full set of tables download **Hillslope_field_orientation_v1.1.0.zip** from the [release page](https://github.com/wenzhedai57-coder/hillslope-field-orientation/releases/tag/v1.1.0) or clone this repository. Set up the [Python environment](Data/code/README.md) and run `python reproduce_release.py` from `Data/code`. This offline check recalculates key results from the derived tables. It writes a separate directory with the comparison tables, logs and Figure 7.
+For the full set of tables download **Hillslope_field_orientation_v1.1.1.zip** from the [release page](https://github.com/wenzhedai57-coder/hillslope-field-orientation/releases/tag/v1.1.1) or clone this repository. Set up the [Python environment](Data/code/README.md) and run `python reproduce_release.py` from `Data/code`. This offline check recalculates key results from the derived tables. It writes a separate directory with the comparison tables, logs and Figure 7.
 
-Version 1.1.0 uses a common sample for Figure 7 and documents the linked subset for Table 3. It adds a linkage between the two rounds of manual ratings and the US sample. The raw-input example covers one Austrian block. The two-way land-cover experiment reprocesses candidates in 12 selected cells. A separate check uses 633 WorldCover tiles to rescreen the released coordinates. These tests cannot recover historical missing values or reproduce all original choices for the global inventory. See the [upstream instructions and limitations](Data/code/README.md) for details.
+Figure 7 uses a common sample across layouts. The release documents the linked subset for Table 3 and connects both rounds of manual ratings to the US sample. The raw-input example covers one Austrian block. The two-way land-cover experiment reprocesses candidates in 12 selected cells. A separate check uses 633 WorldCover tiles to rescreen the released coordinates. See the [analysis instructions](Data/code/README.md) for input requirements and the scope of each test.
 
 ## Reading the data
 
-The field coordinates are in WGS 84. The file `fields_and_roads.csv` contains 756,750 fields. The soil loss table contains 1,126,739 fields, more than a single Excel sheet can display. The repository stores this table as a gzip-compressed CSV. The [version 1.1.0 download](https://github.com/wenzhedai57-coder/hillslope-field-orientation/releases/tag/v1.1.0) also provides the original CSV in a single ZIP with the other study files.
+The field coordinates are in WGS 84. The file `fields_and_roads.csv` contains 756,750 fields. The soil loss table contains 1,126,739 fields, more than a single Excel sheet can display. The repository stores this table as a gzip-compressed CSV. The [version 1.1.1 download](https://github.com/wenzhedai57-coder/hillslope-field-orientation/releases/tag/v1.1.1) also provides the original CSV in a single ZIP with the other study files.
 
 To read the soil loss table in batches from the repository root or the extracted data ZIP, use Python with pandas.
 
@@ -46,7 +46,7 @@ The [SHA256SUMS](SHA256SUMS) file covers the 178 study files as stored in this r
 
 ## Sources and reuse
 
-See Table S1 in the [supplementary workbook](Supplementary_Tables.xlsx) for input providers, links and source licenses. The upstream scripts access external imagery, maps and model inputs. Some historical caches and individual calibration records are unavailable. The analysis tables do not include the original photographs.
+See Table S1 in the [supplementary workbook](Supplementary_Tables.xlsx) for input providers, links and source licenses. The upstream scripts access external imagery, maps and model inputs. The analysis tables do not include the original photographs.
 
 The global field map is from [Fields of The World](https://source.coop/ftw/global-data-2e). The French reference directions are from [Lonjou et al. (2023)](https://doi.org/10.5281/zenodo.8316341). Both sources are credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 

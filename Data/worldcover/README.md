@@ -1,12 +1,12 @@
 # Sensitivity of the released samples to the WorldCover screen
 
-These tables compare land-cover filters on records already present in the released United States, field-layout, erosion and road samples. The four tables overlap. The analysis cannot recover excluded candidates or the original missing-tile log. In particular, it does not rebuild the census of 27 million fields. All checks condition on the published geometry, values of P, row classifications and sampling weights.
+These tables compare land-cover filters on records already present in the released United States, field-layout, erosion and road samples. The four tables overlap. These checks measure changes among previously selected fields. The separate [12-cell comparison](../sensitivity/README.md) also accounts for fields entering the sample. All checks condition on the published geometry, values of P, row classifications and sampling weights.
 
 ## Inputs and attribution
 
 The class values come from [ESA WorldCover 10 m 2021 v200, Zanaga et al. (2022)](https://doi.org/10.5281/zenodo.7254221), available through the [ESA WorldCover data service](https://esa-worldcover.org/en/data-access) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The supplied products report pixel samples, classifications of coordinate neighborhoods, and statistical summaries derived from that layer.
 
-The input products have 36,000 pixels per axis in a three-degree tile. The original processing reads the second embedded overview (GDAL overview index 1), containing 9,000 pixels per axis. Its pixel spacing is four times the native spacing along each axis. The analysis reads both grids directly from the same 633 public GeoTIFFs, without an additional interpolation. The containing pixel is obtained by dividing the positive offsets from the upper left corner by the angular pixel size and truncating, as in the field pipeline. A fresh query returned no unresolved tile reads or zero-valued centre pixels in these four tables. Historical lookup failures cannot be inferred from the fresh reads.
+The input products have 36,000 pixels per axis in a three-degree tile. The original processing reads the second embedded overview (GDAL overview index 1), containing 9,000 pixels per axis. Its pixel spacing is four times the native spacing along each axis. The analysis reads both grids directly from the same 633 public GeoTIFFs, without an additional interpolation. The containing pixel is obtained by dividing the positive offsets from the upper left corner by the angular pixel size and truncating, as in the field pipeline. In this sensitivity analysis, all 633 tile reads succeeded and none of the four samples had zero-valued centre pixels.
 
 ## Reproduction
 

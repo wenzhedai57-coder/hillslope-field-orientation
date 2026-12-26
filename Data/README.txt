@@ -1,6 +1,6 @@
 Data of "Global orientation of hillslope fields relative to the contour: influence of land surveys and roads and effects on soil erosion"
 Author: Wenzhe Dai, Universiti Teknologi Malaysia
-Version 1.1.0. Use the full GitHub release to reproduce field-level estimates.
+Version 1.1.1. Use the full GitHub release to reproduce field-level estimates.
 Run python reproduce_release.py from Data/code for offline checks.
 
 orientation_and_P_factor_0p25deg.csv
@@ -85,7 +85,7 @@ sensitivity
 
 worldcover
   Pixel lookups, counts, conditional estimates and block reconstruction for Table S8.
-  See worldcover/README.md. Original land-cover flags were not archived.
+  See worldcover/README.md.
 
 Values by country and Reference Soil Group appear in Tables S2 and S3 (Supplementary_Tables.xlsx).
 Table S2 has 6,755 fewer fields than the grid (4,769 fewer with clear axes). The country

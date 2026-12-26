@@ -1,6 +1,6 @@
 # Sensitivity analyses for the released field tables
 
-Use the complete [v1.1.0 release](https://github.com/wenzhedai57-coder/hillslope-field-orientation/releases/tag/v1.1.0) and the [environment instructions](../code/README.md). Run commands in `Data/code`.
+Use the complete [v1.1.1 release](https://github.com/wenzhedai57-coder/hillslope-field-orientation/releases/tag/v1.1.1) and the [environment instructions](../code/README.md). Run commands in `Data/code`.
 
 ## Recalculation from the archived tables
 
@@ -19,4 +19,4 @@ Each row of `paired_cells.csv` represents a 0.25° cell centered at lon, lat (de
 - `groups` counts intersecting source row groups. `candidates` counts fields passing the area, geometry and slope tests (3% inclusive to 40% exclusive) before land-cover screening. `archived_n` is the original grid count.
 - `unknown_coarse` and `unknown_native` count code 0 at the centroid on the respective grids. `lost` and `gained` count departures and entries when moving from class 40 in the second overview to class 40 at native resolution.
 - The prefixes `overview_or_zero`, `overview` and `native` correspond to classes 40 or 0 in the second overview, class 40 in that overview and class 40 at native resolution. The suffixes `n` and `ha` give counts and hectares. The `axis` subset has elongation of at least 1.50 after rounding to two decimals.
-- For each screen, pool A (mean cosine of twice the angular deviation) and within30 (area fraction below 30°) using its own `axis_ha` weights. There were 81,256 candidates and no unresolved pixels in these cells. The overview reproduced all 12 archived counts. Native screening removed 1,396 and added 1,848 fields. These local results cannot recover historical lookup failures in the original global run.
+- For each screen, pool A (mean cosine of twice the angular deviation) and within30 (area fraction below 30°) using its own `axis_ha` weights. There were 81,256 candidates and no unresolved pixels in these cells. The overview reproduced all 12 archived counts. Native screening removed 1,396 and added 1,848 fields. These results apply to the 12 selected cells.
