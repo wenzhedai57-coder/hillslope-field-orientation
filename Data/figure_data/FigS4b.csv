@@ -1,0 +1,13 @@
+land_division,slope_from,slope_to,A,standard_error
+rectangular survey,3,5,0.19412,0.01074
+rectangular survey,5,8,0.32807,0.02034
+rectangular survey,8,12,0.51075,0.02644
+rectangular survey,12,16,0.6123,0.02579
+rectangular survey,16,20,0.68219,0.02918
+rectangular survey,20,40,0.78827,0.0327
+irregular division,3,5,0.23083,0.01543
+irregular division,5,8,0.36207,0.01417
+irregular division,8,12,0.52426,0.01254
+irregular division,12,16,0.66724,0.0136
+irregular division,16,20,0.78242,0.01321
+irregular division,20,40,0.87394,0.01086

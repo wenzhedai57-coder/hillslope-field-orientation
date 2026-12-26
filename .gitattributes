@@ -1,0 +1,5 @@
+Data/** -text
+*.xlsx binary
+*.gz binary
+*.md text eol=lf
+SHA256SUMS text eol=lf

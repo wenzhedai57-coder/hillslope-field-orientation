@@ -1,0 +1,57 @@
+slope_from,slope_to,rows,correction_for_long_slopes,P,lower,upper
+3,5,present rows,0,0.86605,0.86357,0.86925
+3,5,random orientation,0,0.88611,0.88587,0.88639
+3,5,best straight direction,0,0.7572,0.74909,0.76474
+3,5,exact contour rows,0,0.51994,0.51893,0.52112
+3,5,present rows,1,0.91405,0.91136,0.91691
+3,5,random orientation,1,0.92701,0.92577,0.92819
+3,5,best straight direction,1,0.84442,0.83697,0.85089
+3,5,exact contour rows,1,0.69232,0.68709,0.69732
+5,8,present rows,0,0.87162,0.86605,0.87578
+5,8,random orientation,0,0.89092,0.8902,0.89181
+5,8,best straight direction,0,0.77104,0.761,0.78031
+5,8,exact contour rows,0,0.5402,0.53718,0.54398
+5,8,present rows,1,0.94654,0.94171,0.94953
+5,8,random orientation,1,0.95482,0.95261,0.95629
+5,8,best straight direction,1,0.90548,0.89635,0.91175
+5,8,exact contour rows,1,0.80955,0.80023,0.81576
+8,12,present rows,0,0.89008,0.88542,0.89376
+8,12,random orientation,0,0.90986,0.90836,0.91124
+8,12,best straight direction,0,0.80882,0.79554,0.81764
+8,12,exact contour rows,0,0.62005,0.61371,0.62586
+8,12,present rows,1,0.97303,0.97001,0.97486
+8,12,random orientation,1,0.97802,0.97626,0.97912
+8,12,best straight direction,1,0.95358,0.94689,0.95758
+8,12,exact contour rows,1,0.90736,0.89992,0.91199
+12,16,present rows,0,0.9172,0.914,0.92038
+12,16,random orientation,0,0.93394,0.93274,0.93544
+12,16,best straight direction,0,0.84979,0.84354,0.85421
+12,16,exact contour rows,0,0.72155,0.7165,0.72788
+12,16,present rows,1,0.98689,0.9854,0.98778
+12,16,random orientation,1,0.98982,0.98893,0.99035
+12,16,best straight direction,1,0.9766,0.97345,0.97846
+12,16,exact contour rows,1,0.95711,0.95333,0.95932
+16,20,present rows,0,0.94514,0.94249,0.94807
+16,20,random orientation,0,0.95652,0.95517,0.95766
+16,20,best straight direction,0,0.89646,0.89077,0.90119
+16,20,exact contour rows,0,0.81672,0.81102,0.82153
+16,20,present rows,1,0.99295,0.99221,0.99346
+16,20,random orientation,1,0.99476,0.99428,0.99506
+16,20,best straight direction,1,0.98722,0.98574,0.98813
+16,20,exact contour rows,1,0.97793,0.97589,0.97917
+20,30,present rows,0,0.97253,0.97005,0.9757
+20,30,random orientation,0,0.97962,0.97848,0.98035
+20,30,best straight direction,0,0.94802,0.94402,0.95063
+20,30,exact contour rows,0,0.9141,0.90927,0.91716
+20,30,present rows,1,0.99698,0.99645,0.99733
+20,30,random orientation,1,0.99791,0.99752,0.99811
+20,30,best straight direction,1,0.99452,0.99332,0.9951
+20,30,exact contour rows,1,0.99119,0.98956,0.99205
+30,40,present rows,0,0.9968,0.99561,0.99827
+30,40,random orientation,0,0.99783,0.99711,0.99866
+30,40,best straight direction,0,0.99443,0.9927,0.99638
+30,40,exact contour rows,0,0.99083,0.98783,0.99435
+30,40,present rows,1,0.99972,0.99966,0.99979
+30,40,random orientation,1,0.99981,0.99976,0.99986
+30,40,best straight direction,1,0.9995,0.99938,0.9996
+30,40,exact contour rows,1,0.99922,0.999,0.99939

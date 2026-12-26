@@ -1,0 +1,13 @@
+land_division,slopes,fall_line_to_cardinal,share_on_contour,lower,upper,fields
+rectangular survey,3-8,0-15,0.6369,0.59654,0.67573,683
+rectangular survey,3-8,15-30,0.19005,0.14948,0.22986,663
+rectangular survey,3-8,30-45,0.13211,0.09596,0.17014,598
+irregular division,3-8,0-15,0.44368,0.38245,0.50326,435
+irregular division,3-8,15-30,0.2761,0.22842,0.32587,431
+irregular division,3-8,30-45,0.22196,0.17703,0.26439,428
+rectangular survey,8-40,0-15,0.79,0.71429,0.86365,100
+rectangular survey,8-40,15-30,0.34118,0.23655,0.43373,85
+rectangular survey,8-40,30-45,0.44444,0.2656,0.57895,63
+irregular division,8-40,0-15,0.72043,0.58333,0.81892,93
+irregular division,8-40,15-30,0.56522,0.46154,0.64539,115
+irregular division,8-40,30-45,0.53846,0.40323,0.64774,78

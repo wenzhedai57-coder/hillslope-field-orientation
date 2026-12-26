@@ -1,0 +1,13 @@
+place,max_distance_km,land_division,points,lower,upper
+Ohio,60,rectangular survey,23.6863,21.1,26.4
+Ohio,60,Virginia Military District,5.82353,2.1,9.4
+Ohio,30,rectangular survey,22.88596,19.0,27.5
+Ohio,30,Virginia Military District,5.42697,0.2,10.8
+Ohio,15,rectangular survey,24.64267,20.4,29.8
+Ohio,15,Virginia Military District,8.78018,2.2,15.2
+boundary between surveyed and irregularly divided states,100,irregular division,13.45665,9.44941,17.37242
+boundary between surveyed and irregularly divided states,100,rectangular survey,21.99962,19.37862,24.48023
+boundary between surveyed and irregularly divided states,50,irregular division,14.16573,9.16539,19.05114
+boundary between surveyed and irregularly divided states,50,rectangular survey,21.61852,18.8715,24.15601
+boundary between surveyed and irregularly divided states,25,irregular division,12.15586,6.92159,17.78616
+boundary between surveyed and irregularly divided states,25,rectangular survey,21.57234,18.34258,24.69153

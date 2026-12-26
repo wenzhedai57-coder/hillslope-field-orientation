@@ -1,0 +1,109 @@
+continent,theta_from,theta_to,share_of_area
+Africa,0,5,0.08207
+Africa,5,10,0.07943
+Africa,10,15,0.07458
+Africa,15,20,0.06698
+Africa,20,25,0.06218
+Africa,25,30,0.05705
+Africa,30,35,0.05453
+Africa,35,40,0.0501
+Africa,40,45,0.04806
+Africa,45,50,0.04734
+Africa,50,55,0.04592
+Africa,55,60,0.04352
+Africa,60,65,0.04367
+Africa,65,70,0.04572
+Africa,70,75,0.04734
+Africa,75,80,0.04863
+Africa,80,85,0.05084
+Africa,85,90,0.05204
+Asia,0,5,0.08342
+Asia,5,10,0.07895
+Asia,10,15,0.07279
+Asia,15,20,0.06692
+Asia,20,25,0.06126
+Asia,25,30,0.05627
+Asia,30,35,0.05207
+Asia,35,40,0.04899
+Asia,40,45,0.04694
+Asia,45,50,0.04471
+Asia,50,55,0.04431
+Asia,55,60,0.0439
+Asia,60,65,0.04506
+Asia,65,70,0.04631
+Asia,70,75,0.04871
+Asia,75,80,0.051
+Asia,80,85,0.05347
+Asia,85,90,0.05493
+Europe,0,5,0.09662
+Europe,5,10,0.09098
+Europe,10,15,0.08287
+Europe,15,20,0.07448
+Europe,20,25,0.06701
+Europe,25,30,0.0596
+Europe,30,35,0.05411
+Europe,35,40,0.04909
+Europe,40,45,0.04637
+Europe,45,50,0.04343
+Europe,50,55,0.04217
+Europe,55,60,0.04098
+Europe,60,65,0.04088
+Europe,65,70,0.04102
+Europe,70,75,0.04165
+Europe,75,80,0.04223
+Europe,80,85,0.04316
+Europe,85,90,0.04333
+North America,0,5,0.09178
+North America,5,10,0.08838
+North America,10,15,0.08198
+North America,15,20,0.07625
+North America,20,25,0.0692
+North America,25,30,0.06334
+North America,30,35,0.05862
+North America,35,40,0.05461
+North America,40,45,0.05007
+North America,45,50,0.04684
+North America,50,55,0.04459
+North America,55,60,0.04224
+North America,60,65,0.04076
+North America,65,70,0.03958
+North America,70,75,0.03879
+North America,75,80,0.03759
+North America,80,85,0.03737
+North America,85,90,0.03801
+South America,0,5,0.09816
+South America,5,10,0.09143
+South America,10,15,0.08414
+South America,15,20,0.07667
+South America,20,25,0.07078
+South America,25,30,0.0644
+South America,30,35,0.05895
+South America,35,40,0.05399
+South America,40,45,0.04932
+South America,45,50,0.04638
+South America,50,55,0.04326
+South America,55,60,0.04115
+South America,60,65,0.0391
+South America,65,70,0.03848
+South America,70,75,0.03703
+South America,75,80,0.03573
+South America,80,85,0.03594
+South America,85,90,0.0351
+Oceania,0,5,0.08699
+Oceania,5,10,0.08724
+Oceania,10,15,0.0791
+Oceania,15,20,0.07752
+Oceania,20,25,0.06937
+Oceania,25,30,0.06353
+Oceania,30,35,0.05966
+Oceania,35,40,0.05506
+Oceania,40,45,0.05232
+Oceania,45,50,0.04636
+Oceania,50,55,0.0456
+Oceania,55,60,0.04361
+Oceania,60,65,0.04017
+Oceania,65,70,0.03949
+Oceania,70,75,0.03872
+Oceania,75,80,0.03849
+Oceania,80,85,0.0387
+Oceania,85,90,0.03805

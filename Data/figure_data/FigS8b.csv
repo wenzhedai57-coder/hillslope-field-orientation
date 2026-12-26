@@ -1,0 +1,7 @@
+case,one_contour,one_contour_lower,one_contour_upper,each_strip,each_strip_lower,each_strip_upper
+main analysis,0.05538,0.04117,0.07562,0.24284,0.22682,0.25916
+slope length halved,0.11245,0.08823,0.14586,0.21163,0.19872,0.22389
+slope length doubled,0.0208,0.01532,0.02923,0.26132,0.24287,0.28257
+working width doubled,0.0602,0.04175,0.08268,0.24573,0.22933,0.2621
+without Brazil,0.07128,0.05887,0.08448,0.22513,0.20637,0.2432
+"exact contour rows (no strips, with strips)",0.11324,0.08737,0.1515,0.3562,0.3334,0.38578

@@ -1,0 +1,31 @@
+slope_from,slope_to,fields,rows,soil_loss_relative_to_downslope_rows,lower,upper
+3,5,2194,present rows,0.91198,0.9053,0.91964
+3,5,2194,passes along one contour,0.80305,0.78933,0.81709
+3,5,2194,passes along each strip,0.66721,0.65294,0.68111
+3,5,2194,"exact contour rows, no strips",0.6917,0.67974,0.70174
+3,5,2194,exact contour rows with strips,0.51697,0.51341,0.52176
+5,8,734,present rows,0.93351,0.92278,0.94096
+5,8,734,passes along one contour,0.86257,0.84084,0.87877
+5,8,734,passes along each strip,0.67533,0.66113,0.68842
+5,8,734,"exact contour rows, no strips",0.79029,0.76511,0.8073
+5,8,734,exact contour rows with strips,0.54389,0.53294,0.5563
+8,12,319,present rows,0.9734,0.96744,0.97589
+8,12,319,passes along one contour,0.94506,0.93259,0.95262
+8,12,319,passes along each strip,0.72901,0.7073,0.74824
+8,12,319,"exact contour rows, no strips",0.91241,0.89688,0.9207
+8,12,319,exact contour rows with strips,0.63148,0.60635,0.64986
+12,16,116,present rows,0.98648,0.9824,0.98887
+12,16,116,passes along one contour,0.97361,0.96488,0.97713
+12,16,116,passes along each strip,0.78493,0.77045,0.7957
+12,16,116,"exact contour rows, no strips",0.96125,0.94823,0.96573
+12,16,116,exact contour rows with strips,0.71752,0.70022,0.73
+16,20,50,present rows,0.9936,0.98771,0.99568
+16,20,50,passes along one contour,0.98546,0.97371,0.98974
+16,20,50,passes along each strip,0.8702,0.85033,0.88795
+16,20,50,"exact contour rows, no strips",0.97815,0.96377,0.9832
+16,20,50,exact contour rows with strips,0.83858,0.81632,0.85711
+20,30,44,present rows,0.9967,0.99486,0.99815
+20,30,44,passes along one contour,0.99337,0.99125,0.99518
+20,30,44,passes along each strip,0.92205,0.89667,0.94779
+20,30,44,"exact contour rows, no strips",0.99065,0.98832,0.9927
+20,30,44,exact contour rows with strips,0.90564,0.8764,0.93524

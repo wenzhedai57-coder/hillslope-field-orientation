@@ -1,0 +1,25 @@
+region,fall_line_to_cardinal_from,fall_line_to_cardinal_to,share_on_contour,standard_error,fields
+Canadian prairies,0.0,7.5,0.48895,0.0084,7328
+Canadian prairies,7.5,15.0,0.4355,0.00733,7047
+Canadian prairies,15.0,22.5,0.27586,0.00788,7000
+Canadian prairies,22.5,30.0,0.20375,0.00811,6881
+Canadian prairies,30.0,37.5,0.16708,0.00836,6895
+Canadian prairies,37.5,45.0,0.15517,0.00731,6857
+Eastern Canada,0.0,7.5,0.29819,0.01663,14387
+Eastern Canada,7.5,15.0,0.29261,0.01336,13930
+Eastern Canada,15.0,22.5,0.27398,0.01065,14056
+Eastern Canada,22.5,30.0,0.27151,0.01111,14062
+Eastern Canada,30.0,37.5,0.27445,0.01868,14356
+Eastern Canada,37.5,45.0,0.28755,0.02437,14926
+US older,0.0,7.5,0.41717,0.01498,76854
+US older,7.5,15.0,0.39166,0.01163,75545
+US older,15.0,22.5,0.34392,0.00989,74724
+US older,22.5,30.0,0.31202,0.01223,72836
+US older,30.0,37.5,0.29227,0.01333,71852
+US older,37.5,45.0,0.28831,0.01348,71163
+US surveyed,0.0,7.5,0.47953,0.01002,212714
+US surveyed,7.5,15.0,0.42105,0.00961,205726
+US surveyed,15.0,22.5,0.29109,0.00953,198824
+US surveyed,22.5,30.0,0.23105,0.01038,192354
+US surveyed,30.0,37.5,0.20329,0.01129,187783
+US surveyed,37.5,45.0,0.19566,0.01131,186156

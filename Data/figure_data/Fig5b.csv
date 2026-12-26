@@ -1,0 +1,19 @@
+land_division,fall_line_to_cardinal_from,fall_line_to_cardinal_to,share_on_contour,lower,upper,fields,share_straight_rows_on_contour
+rectangular survey,0.0,7.5,0.71921,0.67251,0.76405,406,0.71066
+rectangular survey,7.5,15.0,0.58886,0.54177,0.63336,377,0.56704
+rectangular survey,15.0,22.5,0.26042,0.20765,0.3125,384,0.18857
+rectangular survey,22.5,30.0,0.1511,0.1117,0.19018,364,0.09384
+rectangular survey,30.0,37.5,0.19937,0.14103,0.25884,316,0.12759
+rectangular survey,37.5,45.0,0.12754,0.07932,0.17895,345,0.07385
+irregular division,0.0,7.5,0.51852,0.4341,0.59635,270,0.50758
+irregular division,7.5,15.0,0.46512,0.38754,0.53876,258,0.45455
+irregular division,15.0,22.5,0.40426,0.31391,0.48825,282,0.37778
+irregular division,22.5,30.0,0.26515,0.19691,0.32445,264,0.25097
+irregular division,30.0,37.5,0.26429,0.20217,0.32873,280,0.23985
+irregular division,37.5,45.0,0.27876,0.199,0.35295,226,0.25229
+rectangular survey,0.0,15.0,0.65645,0.62059,0.69111,783,0.64229
+rectangular survey,15.0,30.0,0.20722,0.1652,0.24575,748,0.14182
+rectangular survey,30.0,45.0,0.16188,0.11671,0.20552,661,0.09919
+irregular division,0.0,15.0,0.49242,0.42298,0.55993,528,0.48162
+irregular division,15.0,30.0,0.337,0.2732,0.39526,546,0.31569
+irregular division,30.0,45.0,0.27075,0.21067,0.32373,506,0.2454

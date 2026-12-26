@@ -1,0 +1,25 @@
+max_distance_km,land_division,fall_line_to_cardinal,share_on_contour,lower,upper,fields
+60,rectangular survey,0-15,0.38783,0.35798,0.42606,3089
+60,rectangular survey,15-30,0.21925,0.19921,0.245,2805
+60,rectangular survey,30-45,0.15096,0.13027,0.17807,2643
+60,rectangular survey,all,0.25911,0.23896,0.28758,8537
+60,Virginia Military District,0-15,0.29607,0.26376,0.33738,2111
+60,Virginia Military District,15-30,0.24677,0.22024,0.28109,2087
+60,Virginia Military District,30-45,0.23783,0.20798,0.27344,2178
+60,Virginia Military District,all,0.26004,0.23671,0.29396,6376
+30,rectangular survey,0-15,0.39761,0.36105,0.45572,1255
+30,rectangular survey,15-30,0.22137,0.18371,0.27072,1179
+30,rectangular survey,30-45,0.16875,0.13728,0.21749,1120
+30,rectangular survey,all,0.26702,0.23726,0.31186,3554
+30,Virginia Military District,0-15,0.33427,0.28463,0.39391,1068
+30,Virginia Military District,15-30,0.28943,0.25588,0.32782,1116
+30,Virginia Military District,30-45,0.28,0.23467,0.33963,1150
+30,Virginia Military District,all,0.30054,0.26686,0.34464,3334
+15,rectangular survey,0-15,0.41497,0.37465,0.47059,588
+15,rectangular survey,15-30,0.21391,0.1788,0.24792,575
+15,rectangular survey,30-45,0.16854,0.12224,0.22375,534
+15,rectangular survey,all,0.2693,0.23623,0.30991,1697
+15,Virginia Military District,0-15,0.3351,0.27998,0.39739,567
+15,Virginia Military District,15-30,0.27337,0.22522,0.31733,567
+15,Virginia Military District,30-45,0.2473,0.20577,0.30443,647
+15,Virginia Military District,all,0.28355,0.25481,0.32664,1781

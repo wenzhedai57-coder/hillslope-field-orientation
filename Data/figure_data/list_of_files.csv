@@ -1,0 +1,39 @@
+file,content,rows
+Fig1c.csv,Parcels on both sides of the border between Austria and the Czech Republic (outlines as WKT),2435
+Fig2.csv,Contour alignment index A in cells of 0.5 degrees,11456
+Fig3a.csv,Distribution of the angle between field and contour,18
+Fig3b.csv,A by slope and field size,56
+Fig3c.csv,A by country,26
+Fig3d.csv,A by Reference Soil Group,20
+Fig4a.csv,Fields shown in the photographs,5
+Fig4b.csv,Deviation of detected rows from rows digitized by hand,18
+Fig4cd.csv,Crop rows and long axes by region,20
+Fig5a.csv,Fields in the United States with a row direction,3593
+Fig5b.csv,"Fields with rows on the contour by direction of the fall line, in classes of 7.5 and of 15 degrees",18
+Fig5c.csv,"Long axes on the contour near the boundary of the Virginia Military District, Ohio (Fig. 5c: 30 km)",24
+Fig5d.csv,Long axes on the contour in Canada and the United States,24
+Fig6a.csv,Fields parallel or perpendicular to road and contour by distance,11
+Fig6b.csv,The same by slope,13
+Fig6c.csv,Fields on the contour by angle between road and contour or fall line,12
+Fig6d.csv,Photographed fields adjacent to a road with rows on the contour,20
+Fig7a_FigS8a.csv,"Support-practice factor by slope, weighted by potential soil loss (equal to soil loss relative to rows along the fall line)",56
+Fig7b.csv,Share of the contour protection realized,4
+Fig8abc.csv,"Example field: boundary, contour lines, every second pass of 9 m width and grass strips (WKT, meters from the center of the field)",161
+Fig8d.csv,Modeled soil loss by slope for the sample in which passes were laid out,30
+Fig8e.csv,Additional field time and reduction of soil loss,2400
+FigS1a.csv,A for other thresholds,12
+FigS1b.csv,Alignment for two elevation models,5
+FigS1c.csv,Angle between field and contour by continent,108
+FigS2bcd.csv,Official parcels near three borders (Fig. S2a and e: Table S4),72
+FigS3.csv,A in cells of 0.1 degrees from official parcels and from the global field map,8074
+FigS4a.csv,Angle between rows and nearest cardinal direction,60
+FigS4b.csv,A of all hillslope fields in both groups of states,12
+FigS4c.csv,Rows on the contour on gentle and steep slopes,12
+FigS4d.csv,Contrast between hillslope directions on both sides of two boundaries,12
+FigS4e.csv,Fields with rows curving along the contour shown in the photographs,4
+FigS6a.csv,Fields on the contour by road direction in parts of the sample,19
+FigS6b.csv,Alignment with road and contour by continent,6
+FigS8b.csv,Reduction of soil loss for different assumptions,6
+FigS8c.csv,Concentration of the reduction,10
+FigS8d.csv,Soil loss by continent relative to rows along the fall line,6
+Table3_fields.csv,Results for the 3465 fields in which passes were laid out,3465

@@ -1,0 +1,11 @@
+rows,share_of_cropland,share_of_reduction
+exact contour rows with strips,0.05,0.25104
+exact contour rows with strips,0.1,0.42753
+exact contour rows with strips,0.2,0.65933
+exact contour rows with strips,0.3,0.79627
+exact contour rows with strips,0.5,0.93486
+exact contour rows without strips,0.05,0.1953
+exact contour rows without strips,0.1,0.34051
+exact contour rows without strips,0.2,0.57499
+exact contour rows without strips,0.3,0.74897
+exact contour rows without strips,0.5,0.9295
